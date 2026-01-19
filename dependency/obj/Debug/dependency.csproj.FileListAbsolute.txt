@@ -1,0 +1,7 @@
+C:\Users\Administrator\source\repos\dependency\dependency\bin\Debug\dependency.exe.config
+C:\Users\Administrator\source\repos\dependency\dependency\bin\Debug\dependency.exe
+C:\Users\Administrator\source\repos\dependency\dependency\bin\Debug\dependency.pdb
+C:\Users\Administrator\source\repos\dependency\dependency\obj\Debug\dependency.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\dependency\dependency\obj\Debug\dependency.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\dependency\dependency\obj\Debug\dependency.exe
+C:\Users\Administrator\source\repos\dependency\dependency\obj\Debug\dependency.pdb
